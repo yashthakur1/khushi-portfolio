@@ -209,7 +209,7 @@ body::after {
 .hero {
     min-height: 120vh;
     position: relative;
-    padding: 150px 20px 300px;
+    padding: 150px 20px 0;
     overflow: hidden;
 }
 
@@ -384,7 +384,7 @@ body::after {
     background: white;
     padding: 80px 20px 100px;
     position: relative;
-    margin-top: -100px; /* Overlap with hero fade */
+    margin-top: 0;
 }
 
 .intro-content {
@@ -1006,7 +1006,7 @@ body::after {
     
     .hero {
         min-height: 100vh;
-        padding: 120px 20px 200px;
+        padding: 120px 20px 0;
     }
     
     .hero-image-container {
@@ -1026,7 +1026,7 @@ body::after {
     
     .intro-section {
         padding: 60px 20px 80px;
-        margin-top: -50px;
+        margin-top: 0;
     }
     
     .intro-content {
