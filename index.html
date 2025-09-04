@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Khushi Thakur - Portfolio</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:ital,wght@0,400;1,600&family=Anton&family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;1,600&family=Anton&family=Poppins:wght@600&display=swap" rel="stylesheet">
     <link href="https://fonts.cdnfonts.com/css/heading-pro-trial" rel="stylesheet">
 </head>
 <body>
@@ -30,58 +30,37 @@
 
     <!-- Hero Section -->
     <section class="hero">
-        <!-- Top Wavy Lines -->
-        <div class="wavy-lines-top">
-            <svg viewBox="0 0 1440 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M0 100C200 50 400 150 600 100C800 50 1000 150 1200 100C1400 50 1440 100 1440 100" stroke="#E8D85C" stroke-width="2" opacity="0.5"/>
-            </svg>
-        </div>
-
-        <!-- Main decorative wavy line behind everything -->
-        <div class="hero-wavy-line">
-            <svg viewBox="0 0 1440 600" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M-100 300C200 100 500 500 800 200C1100 -100 1400 400 1540 300" stroke="#E8D85C" stroke-width="2.5" opacity="0.4"/>
-            </svg>
-        </div>
-
-        <!-- Additional decorative elements -->
-        <div class="hero-circle-line left">
-            <svg viewBox="0 0 200 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M50 50C50 150 150 200 150 300C150 350 100 400 50 400" stroke="#E8D85C" stroke-width="2" opacity="0.3"/>
-            </svg>
-        </div>
-
-        <div class="hero-circle-line right">
-            <svg viewBox="0 0 200 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M150 50C150 150 50 200 50 300C50 350 100 400 150 400" stroke="#E8D85C" stroke-width="2" opacity="0.3"/>
-            </svg>
+        <!-- Wavy line background image -->
+        <div class="hero-wavy-background">
+            <img src="images/wavy-line-khushi.png" alt="" class="wavy-line-bg">
         </div>
 
         <!-- Main Title - Behind Image -->
-        <div class="hero-name">
-            <h1 class="main-title">KHUSHI THAKUR</h1>
+        <div class="hero-title-container">
+            <h1 class="hero-title">KHUSHI THAKUR</h1>
         </div>
         
-        <!-- Hero Image - On top of title -->
-        <div class="hero-image-container">
-            <img src="images/khushi-profile.png" alt="Khushi Thakur" class="hero-image">
-            <!-- Bottom fade effect -->
-            <div class="image-fade-bottom"></div>
+        <!-- Hero Image with floating tags -->
+        <div class="hero-content">
+            <!-- Hero Image -->
+            <div class="hero-image-wrapper">
+                <img src="images/khushi-profile.png" alt="Khushi Thakur" class="hero-image">
+                
+                <!-- Floating Tags positioned around image -->
+                <div class="floating-tag tag-visual">
+                    <span>Visual Design</span>
+                </div>
+                <div class="floating-tag tag-people">
+                    <span>People & Culture</span>
+                </div>
+                <div class="floating-tag tag-merch">
+                    <span>Merchandising</span>
+                </div>
+            </div>
         </div>
 
-        <!-- Floating Tags -->
-        <div class="floating-tag tag-visual">
-            <span>Visual Design</span>
-        </div>
-        <div class="floating-tag tag-people">
-            <span>People & Culture</span>
-        </div>
-        <div class="floating-tag tag-merch">
-            <span>Merchandising</span>
-        </div>
-
-        <!-- Gradient Overlay at Bottom -->
-        <div class="hero-gradient"></div>
+        <!-- Bottom fade gradient -->
+        <div class="hero-fade-bottom"></div>
     </section>
 
     <!-- Intro Section -->
@@ -89,7 +68,7 @@
         <div class="intro-content">
             <div class="spark-left">
                 <svg width="105" height="103" viewBox="0 0 105 103" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M52.5 0C52.5 28.5 28.5 52.5 0 52.5C28.5 52.5 52.5 76.5 52.5 103C52.5 76.5 76.5 52.5 105 52.5C76.5 52.5 52.5 28.5 52.5 0Z" fill="#93CEFF"/>
+                    <path d="M52.5 0C52.5 28.5 28.5 52.5 0 52.5C28.5 52.5 52.5 76.5 52.5 103C52.5 76.5 76.5 52.5 105 52.5C76.5 52.5 52.5 28.5 52.5 0Z" fill="#B8E0F5"/>
                 </svg>
             </div>
             <div class="intro-text-container">
@@ -102,7 +81,7 @@
             </div>
             <div class="spark-right">
                 <svg width="75" height="75" viewBox="0 0 75 75" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M37.5 0C37.5 20.7 20.7 37.5 0 37.5C20.7 37.5 37.5 54.3 37.5 75C37.5 54.3 54.3 37.5 75 37.5C54.3 37.5 37.5 20.7 37.5 0Z" fill="#FF7F50"/>
+                    <path d="M37.5 0C37.5 20.7 20.7 37.5 0 37.5C20.7 37.5 37.5 54.3 37.5 75C37.5 54.3 54.3 37.5 75 37.5C54.3 37.5 37.5 20.7 37.5 0Z" fill="#FFD4B5"/>
                 </svg>
             </div>
         </div>
@@ -242,7 +221,7 @@
     <!-- CTA Section -->
     <section class="cta-section">
         <div class="cta-banner">
-            <h2>HIRE ME</h2>
+            <h2 class="hire-me-text">HIRE ME</h2>
         </div>
     </section>
 
